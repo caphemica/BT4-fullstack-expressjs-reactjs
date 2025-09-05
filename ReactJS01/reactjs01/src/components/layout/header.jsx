@@ -2,7 +2,7 @@ import React, { useContext, useState } from "react";
 import {
   UsergroupAddOutlined,
   HomeOutlined,
-  settingOutLined,
+  SettingOutlined,
 } from "@ant-design/icons";
 import { Menu } from "antd";
 import { Link, useNavigate } from "react-router-dom";
@@ -31,7 +31,7 @@ const Header = () => {
     {
       label: `Welcome ${auth?.user?.email ?? ""}`,
       key: "SubMenu",
-      icon: <settingOutLined />,
+      icon: <SettingOutlined />,
       children: [
         ...(auth.isAuthenticated
           ? [
@@ -74,7 +74,7 @@ const Header = () => {
   return (
     <Menu
       onClick={onClick}
-      selectedKey={[current]}
+      selectedKeys={[current]}
       mode="horizontal"
       items={items}
     />

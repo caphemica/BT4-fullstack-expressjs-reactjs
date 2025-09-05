@@ -1,6 +1,8 @@
 import React from "react";
-import { ReactDOM } from "react-dom/client";
+//import { ReactDOM } from "react-dom/client";
+import ReactDOM from "react-dom/client";
 import App from './App.jsx'
+import { createRoot } from "react-dom/client";
 import './styles/global.css'
 
 import {
@@ -38,10 +40,18 @@ const router = createBrowserRouter([
   },
 ]);
 
-ReactDOM.createRoot(document.getElementById('root')).render(
+// ReactDOM.createRoot(document.getElementById('root')).render(
+//   <React.StrictMode>
+//     <AuthWrapper>
+//       <RouterProvider router={router} />
+//     </AuthWrapper>
+//   </React.StrictMode>
+// )
+
+createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <AuthWrapper>
       <RouterProvider router={router} />
     </AuthWrapper>
   </React.StrictMode>
-)
+);

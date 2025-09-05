@@ -12,7 +12,7 @@ function App() {
   useEffect(() => {
     const fetchAccount = async () => {
       setAppLoading(true);
-      const res = await axios.get('/vi/api/user');
+      const res = await axios.get('/v1/api/user');
       if (res && !res.message) {
         setAuth({
           isAuthenticated: true,

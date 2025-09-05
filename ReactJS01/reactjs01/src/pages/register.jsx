@@ -2,7 +2,7 @@ import React from 'react'
 import {Button, Col, Divider, Form, Input, notification, Row} from 'antd'
 import {createUserApi} from '../util/api'
 import {Link, useNavigate} from 'react-router-dom'
-import {ArrowLeftOutlined} from '@ant=design/icons'
+import {ArrowLeftOutlined} from '@ant-design/icons'
 
 const RegisterPage = () => {
     const navigate = useNavigate();
@@ -39,7 +39,7 @@ const RegisterPage = () => {
               borderRadius: "5px",
             }}
           >
-            <legend>Đăng Ký Tài KHoản</legend>
+            <legend>Đăng Ký Tài Khoản</legend>
             <Form
               name="basic"
               onFinish={onFinish}
